@@ -26,14 +26,14 @@ they do not establish that every binary platform has finished building.
 |---|---|---|
 | n4m | 1.5.1 | `25041f88bebb21a19748799c1681e138a3d55dfb` |
 | pls4all | 1.5.1 | `25041f88bebb21a19748799c1681e138a3d55dfb` |
-| nirs4allformats | 0.3.1 | `89f191396772c71379e7ad788f29f30472369498` |
+| nirs4allformats | 0.4.0 | `4c8cbea8a74291d863d7cf1230327c0e1459da6b` |
 | nirs4allio | 0.4.0 | `c1c3cdfa0e394ef696c56ac65bfabdef1b65a468` |
 | dagml | 0.5.0 | `d3608565a5fe27875d4b64e54035eb8b4c05b204` |
 | dagmldata | 0.2.17 | `8c86f13d3ff1c3fbdba94e18d73d4c2b367320c3` |
 | nirs4alldatasets | 0.4.0 | `74bd2c6a21d344771efa0c23695216e667daba6b` |
 | nirs4all | 0.8.0 | `d1d7517cb45813722e9c9d74b1a2181bc8f000a8` |
 
-The weekday reader cohort selects Formats 0.3.1, IO 0.4.0 and Datasets
+The registry selects Formats 0.4.0, IO 0.4.0 and Datasets
 0.4.0. Each source revision matches the owner release tag. The owner R
 workflows and the R-universe platform builds report their own results.
 
