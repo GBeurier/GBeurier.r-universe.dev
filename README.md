@@ -31,7 +31,7 @@ they do not establish that every binary platform has finished building.
 | dagml | 0.5.0 | `d3608565a5fe27875d4b64e54035eb8b4c05b204` |
 | dagmldata | 0.2.17 | `8c86f13d3ff1c3fbdba94e18d73d4c2b367320c3` |
 | nirs4alldatasets | 0.4.0 | `74bd2c6a21d344771efa0c23695216e667daba6b` |
-| nirs4all | 0.8.0 | `d1d7517cb45813722e9c9d74b1a2181bc8f000a8` |
+| nirs4all | 0.9.0 | `e42b32f99a6be775d0c6ebdf4d539dca3b9b4dcb` |
 
 The registry selects Formats 0.4.0, IO 0.4.0 and Datasets
 0.4.0. Each source revision matches the owner release tag. The owner R
