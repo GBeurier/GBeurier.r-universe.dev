@@ -24,8 +24,8 @@ they do not establish that every binary platform has finished building.
 
 | R package | Selected source version | Registry reference |
 |---|---|---|
-| n4m | 1.5.1 | `25041f88bebb21a19748799c1681e138a3d55dfb` |
-| pls4all | 1.5.1 | `25041f88bebb21a19748799c1681e138a3d55dfb` |
+| n4m | 1.10.0 | `0f37c1918a3eadaad09c9031850056e8020bd644` |
+| pls4all | 1.10.0 | `0f37c1918a3eadaad09c9031850056e8020bd644` |
 | nirs4allformats | 0.4.0 | `4c8cbea8a74291d863d7cf1230327c0e1459da6b` |
 | nirs4allio | 0.4.0 | `c1c3cdfa0e394ef696c56ac65bfabdef1b65a468` |
 | dagml | 0.5.0 | `d3608565a5fe27875d4b64e54035eb8b4c05b204` |
