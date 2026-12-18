@@ -26,16 +26,18 @@ they do not establish that every binary platform has finished building.
 |---|---|---|
 | n4m | 1.10.0 | `0f37c1918a3eadaad09c9031850056e8020bd644` |
 | pls4all | 1.10.0 | `0f37c1918a3eadaad09c9031850056e8020bd644` |
-| nirs4allformats | 0.4.0 | `4c8cbea8a74291d863d7cf1230327c0e1459da6b` |
-| nirs4allio | 0.4.0 | `c1c3cdfa0e394ef696c56ac65bfabdef1b65a468` |
-| dagml | 0.10.0 | `5aa36f17032b71dea8c1ec4e961f9d06b8fbc45d` |
-| dagmldata | 0.2.17 | `8c86f13d3ff1c3fbdba94e18d73d4c2b367320c3` |
+| nirs4allformats | 0.5.0 | `c281586ec152840831282fd445cebbaf4540d373` |
+| nirs4allio | 0.6.1 | `5e65d9886caa5703506d5b7238c415c9ed58b8b5` |
+| dagml | 0.11.0 | `47d32f9a59cfafd9fe849a55ab7a0e1e8ffa6173` |
+| dagmldata | 0.3.1 | `83ba0e6d79ad26a0f7bb320605609069f73b8f44` |
 | nirs4alldatasets | 0.4.0 | `74bd2c6a21d344771efa0c23695216e667daba6b` |
 | nirs4all | 0.9.0 | `1f6090b34766f1b32253296fe146ab225011e6da` |
 
-The registry selects Formats 0.4.0, IO 0.4.0 and Datasets
-0.4.0. Each source revision matches the owner release tag. The owner R
-workflows and the R-universe platform builds report their own results.
+Formats, IO and DAG-ML use the commits of their release tags. For
+dagmldata 0.3.1 the selected commit follows the release tag and refreshes
+the standalone Rust dependency lock for the R package. It selects the
+published DMD 0.3.1 crates and serde_json 1.0.157. The owner R workflows
+and the R-universe platform builds report their own results.
 
 Both Methods packages use the same explicit commit. The other entries also use
 explicit commits or release tags; none implicitly follows a default branch.

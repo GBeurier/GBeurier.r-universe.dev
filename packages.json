@@ -14,25 +14,25 @@
   {
     "package": "nirs4allformats",
     "url": "https://github.com/GBeurier/nirs4all-formats",
-    "branch": "4c8cbea8a74291d863d7cf1230327c0e1459da6b",
+    "branch": "c281586ec152840831282fd445cebbaf4540d373",
     "subdir": "bindings/r/nirs4allformats"
   },
   {
     "package": "nirs4allio",
     "url": "https://github.com/GBeurier/nirs4all-io",
-    "branch": "c1c3cdfa0e394ef696c56ac65bfabdef1b65a468",
+    "branch": "5e65d9886caa5703506d5b7238c415c9ed58b8b5",
     "subdir": "bindings/r"
   },
   {
     "package": "dagml",
     "url": "https://github.com/GBeurier/dag-ml",
-    "branch": "5aa36f17032b71dea8c1ec4e961f9d06b8fbc45d",
+    "branch": "47d32f9a59cfafd9fe849a55ab7a0e1e8ffa6173",
     "subdir": "bindings/r"
   },
   {
     "package": "dagmldata",
     "url": "https://github.com/GBeurier/dag-ml-data",
-    "branch": "8c86f13d3ff1c3fbdba94e18d73d4c2b367320c3",
+    "branch": "83ba0e6d79ad26a0f7bb320605609069f73b8f44",
     "subdir": "crates/dag-ml-data-r"
   },
   {
