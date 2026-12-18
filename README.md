@@ -31,9 +31,9 @@ they do not establish that every binary platform has finished building.
 | dagml | 0.12.0 | `1b300b5ddaf4351c0d8de2bd10d1433382dd04bf` |
 | dagmldata | 0.3.1 | `83ba0e6d79ad26a0f7bb320605609069f73b8f44` |
 | nirs4alldatasets | 0.4.0 | `74bd2c6a21d344771efa0c23695216e667daba6b` |
-| nirs4all | 0.9.0 | `1f6090b34766f1b32253296fe146ab225011e6da` |
+| nirs4all | 0.10.0 | `24fdad9965395ea8df1c3dd4efe1e174c7fa3067` |
 
-Formats, IO and DAG-ML use the commits of their release tags. For
+Formats, IO, DAG-ML and the R SDK use their release tag commits. For
 dagmldata 0.3.1 the selected commit follows the release tag and refreshes
 the standalone Rust dependency lock for the R package. It selects the
 published DMD 0.3.1 crates and serde_json 1.0.157. The owner R workflows
