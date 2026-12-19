@@ -31,7 +31,7 @@ they do not establish that every binary platform has finished building.
 | dagml | 0.12.1 | `bc0d47011afd84d0e192b327548d5fa1e4e75c44` |
 | dagmldata | 0.3.1 | `83ba0e6d79ad26a0f7bb320605609069f73b8f44` |
 | nirs4alldatasets | 0.4.0 | `74bd2c6a21d344771efa0c23695216e667daba6b` |
-| nirs4all | 0.11.0 | `5d946027db5e1bb774df26dd1d3c21665fe2ac56` |
+| nirs4all | 0.11.1 | `b0915207eaa23127161520ec872c93e0e9c1f5e2` |
 
 Formats, IO, DAG-ML and the R SDK use their release tag commits. For
 dagmldata 0.3.1 the selected commit follows the release tag and refreshes
