@@ -26,7 +26,7 @@
   {
     "package": "dagml",
     "url": "https://github.com/GBeurier/dag-ml",
-    "branch": "1b300b5ddaf4351c0d8de2bd10d1433382dd04bf",
+    "branch": "bc0d47011afd84d0e192b327548d5fa1e4e75c44",
     "subdir": "bindings/r"
   },
   {
@@ -44,6 +44,6 @@
   {
     "package": "nirs4all",
     "url": "https://github.com/GBeurier/nirs4all-r",
-    "branch": "24fdad9965395ea8df1c3dd4efe1e174c7fa3067"
+    "branch": "5d946027db5e1bb774df26dd1d3c21665fe2ac56"
   }
 ]
