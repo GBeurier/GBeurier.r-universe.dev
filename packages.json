@@ -2,14 +2,14 @@
   {
     "package": "n4m",
     "url": "https://github.com/GBeurier/nirs4all-methods",
-    "branch": "0f37c1918a3eadaad09c9031850056e8020bd644",
+    "branch": "936ffbbdb51cd3a0396040f57b9b39855d1947c2",
     "subdir": "bindings/r/n4m"
   },
   {
     "package": "pls4all",
     "url": "https://github.com/GBeurier/nirs4all-methods",
     "subdir": "bindings/r/pls4all",
-    "branch": "0f37c1918a3eadaad09c9031850056e8020bd644"
+    "branch": "936ffbbdb51cd3a0396040f57b9b39855d1947c2"
   },
   {
     "package": "nirs4allformats",
@@ -20,25 +20,25 @@
   {
     "package": "nirs4allio",
     "url": "https://github.com/GBeurier/nirs4all-io",
-    "branch": "5e65d9886caa5703506d5b7238c415c9ed58b8b5",
+    "branch": "52b8e3471e75ba197cfaa2257210d21953c3bfe8",
     "subdir": "bindings/r"
   },
   {
     "package": "dagml",
     "url": "https://github.com/GBeurier/dag-ml",
-    "branch": "bc0d47011afd84d0e192b327548d5fa1e4e75c44",
+    "branch": "707138fbca1a99f82ba74a10af4c21f22b3d2a3f",
     "subdir": "bindings/r"
   },
   {
     "package": "dagmldata",
     "url": "https://github.com/GBeurier/dag-ml-data",
-    "branch": "83ba0e6d79ad26a0f7bb320605609069f73b8f44",
+    "branch": "15158873a3034f3e8213be895483533ee5d780db",
     "subdir": "crates/dag-ml-data-r"
   },
   {
     "package": "nirs4alldatasets",
     "url": "https://github.com/GBeurier/nirs4all-datasets",
-    "branch": "74bd2c6a21d344771efa0c23695216e667daba6b",
+    "branch": "486b7b19d4069cd7fc6fe3eb107ceee89ff45464",
     "subdir": "bindings/r/nirs4alldatasets"
   },
   {
