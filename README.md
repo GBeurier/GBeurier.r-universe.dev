@@ -24,25 +24,18 @@ they do not establish that every binary platform has finished building.
 
 | R package | Selected source version | Registry reference |
 |---|---|---|
-| n4m | 1.10.0 | `0f37c1918a3eadaad09c9031850056e8020bd644` |
-| pls4all | 1.10.0 | `0f37c1918a3eadaad09c9031850056e8020bd644` |
-| nirs4allformats | 0.5.0 | `c281586ec152840831282fd445cebbaf4540d373` |
-| nirs4allio | 0.6.1 | `5e65d9886caa5703506d5b7238c415c9ed58b8b5` |
-| dagml | 0.12.1 | `bc0d47011afd84d0e192b327548d5fa1e4e75c44` |
-| dagmldata | 0.3.1 | `83ba0e6d79ad26a0f7bb320605609069f73b8f44` |
-| nirs4alldatasets | 0.4.0 | `74bd2c6a21d344771efa0c23695216e667daba6b` |
-| nirs4all | 0.11.1 | `b0915207eaa23127161520ec872c93e0e9c1f5e2` |
+| n4m | 1.11.0 | `936ffbbdb51cd3a0396040f57b9b39855d1947c2` |
+| pls4all | 1.11.0 | `936ffbbdb51cd3a0396040f57b9b39855d1947c2` |
+| nirs4allformats | 0.6.0 | `58341c932117d5ed1738ffb1483fa0c11b3d857a` |
+| nirs4allio | 0.8.0 | `52b8e3471e75ba197cfaa2257210d21953c3bfe8` |
+| dagml | 0.13.0 | `707138fbca1a99f82ba74a10af4c21f22b3d2a3f` |
+| dagmldata | 0.4.0 | `15158873a3034f3e8213be895483533ee5d780db` |
+| nirs4alldatasets | 0.5.0 | `486b7b19d4069cd7fc6fe3eb107ceee89ff45464` |
+| nirs4all | 0.12.0 | `57385c90267c8f7af73c58bb45de023f537e540f` |
 
-Formats, IO, DAG-ML and the R SDK use their release tag commits. For
-dagmldata 0.3.1 the selected commit follows the release tag and refreshes
-the standalone Rust dependency lock for the R package. It selects the
-published DMD 0.3.1 crates and serde_json 1.0.157. The owner R workflows
-and the R-universe platform builds report their own results.
-
-Both Methods packages use the same explicit commit. The other entries also use
-explicit commits or release tags; none implicitly follows a default branch.
-These references select R source packages and do not replace PyPI, npm or
-crates.io artifacts or move the package repositories' Main branches.
+The registry pins each source by commit. The two Methods packages share
+the same release commit. For dagmldata 0.4.0, the commit following the
+release tag locks the published DMD 0.4.0 crates for the R package.
 
 Actual published versions, source commits and platform results are available on
 the [build dashboard](https://gbeurier.r-universe.dev/builds) and each package's
