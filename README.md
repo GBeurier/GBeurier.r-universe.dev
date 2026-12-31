@@ -28,7 +28,7 @@ they do not establish that every binary platform has finished building.
 | pls4all | 1.11.0 | `936ffbbdb51cd3a0396040f57b9b39855d1947c2` |
 | nirs4allformats | 0.6.0 | `58341c932117d5ed1738ffb1483fa0c11b3d857a` |
 | nirs4allio | 0.8.1 | `904459b414334bd70cd61c59ae08d59f5e8512bb` |
-| dagml | 0.13.0 | `707138fbca1a99f82ba74a10af4c21f22b3d2a3f` |
+| dagml | 0.13.1 | `bcee2a873537ac2422aa5969e12a28a9c1db3634` |
 | dagmldata | 0.4.0 | `15158873a3034f3e8213be895483533ee5d780db` |
 | nirs4alldatasets | 0.7.0 | `ab21288cbfa5e75f06b02467a2029cf3bbbfa95b` |
 | nirs4all | 0.12.0 | `57385c90267c8f7af73c58bb45de023f537e540f` |
