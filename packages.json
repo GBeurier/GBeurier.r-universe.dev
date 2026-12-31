@@ -43,7 +43,8 @@
   },
   {
     "package": "nirs4all",
-    "url": "https://github.com/GBeurier/nirs4all-r",
-    "branch": "57385c90267c8f7af73c58bb45de023f537e540f"
+    "url": "https://github.com/GBeurier/nirs4all",
+    "branch": "r-v0.12.1",
+    "subdir": "r"
   }
 ]

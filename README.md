@@ -15,7 +15,7 @@
 | **dagml** | R binding for the DAG-ML execution contracts |
 | **dagmldata** | R surface for DAG-ML typed data contracts |
 | **nirs4alldatasets** | Curated NIRS reference dataset catalog |
-| **nirs4all** | End-user R pipeline package from `nirs4all-r` |
+| **nirs4all** | End-user R pipeline package from `nirs4all/r` |
 
 Each package uses the repository and subdirectory declared in `packages.json`.
 Existing `.prepare` hooks stage native sources where the package needs them.
@@ -31,9 +31,9 @@ they do not establish that every binary platform has finished building.
 | dagml | 0.13.1 | `bcee2a873537ac2422aa5969e12a28a9c1db3634` |
 | dagmldata | 0.4.0 | `15158873a3034f3e8213be895483533ee5d780db` |
 | nirs4alldatasets | 0.7.0 | `ab21288cbfa5e75f06b02467a2029cf3bbbfa95b` |
-| nirs4all | 0.12.0 | `57385c90267c8f7af73c58bb45de023f537e540f` |
+| nirs4all | 0.12.1 | `r-v0.12.1` |
 
-The registry pins each source by commit. The two Methods packages share
+The registry selects each source by release tag or commit. The two Methods packages share
 the same release commit. For dagmldata 0.4.0, the commit following the
 release tag locks the published DMD 0.4.0 crates for the R package.
 
