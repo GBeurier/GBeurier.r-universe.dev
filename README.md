@@ -27,10 +27,10 @@ they do not establish that every binary platform has finished building.
 | n4m | 1.11.0 | `936ffbbdb51cd3a0396040f57b9b39855d1947c2` |
 | pls4all | 1.11.0 | `936ffbbdb51cd3a0396040f57b9b39855d1947c2` |
 | nirs4allformats | 0.6.0 | `58341c932117d5ed1738ffb1483fa0c11b3d857a` |
-| nirs4allio | 0.8.0 | `52b8e3471e75ba197cfaa2257210d21953c3bfe8` |
+| nirs4allio | 0.8.1 | `904459b414334bd70cd61c59ae08d59f5e8512bb` |
 | dagml | 0.13.0 | `707138fbca1a99f82ba74a10af4c21f22b3d2a3f` |
 | dagmldata | 0.4.0 | `15158873a3034f3e8213be895483533ee5d780db` |
-| nirs4alldatasets | 0.5.0 | `486b7b19d4069cd7fc6fe3eb107ceee89ff45464` |
+| nirs4alldatasets | 0.6.0 | `2b2ecdb92d176fd0bfed6e96f1dd76626604f4bb` |
 | nirs4all | 0.12.0 | `57385c90267c8f7af73c58bb45de023f537e540f` |
 
 The registry pins each source by commit. The two Methods packages share

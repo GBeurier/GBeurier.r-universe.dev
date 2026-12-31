@@ -20,7 +20,7 @@
   {
     "package": "nirs4allio",
     "url": "https://github.com/GBeurier/nirs4all-io",
-    "branch": "52b8e3471e75ba197cfaa2257210d21953c3bfe8",
+    "branch": "904459b414334bd70cd61c59ae08d59f5e8512bb",
     "subdir": "bindings/r"
   },
   {
@@ -38,7 +38,7 @@
   {
     "package": "nirs4alldatasets",
     "url": "https://github.com/GBeurier/nirs4all-datasets",
-    "branch": "486b7b19d4069cd7fc6fe3eb107ceee89ff45464",
+    "branch": "2b2ecdb92d176fd0bfed6e96f1dd76626604f4bb",
     "subdir": "bindings/r/nirs4alldatasets"
   },
   {
